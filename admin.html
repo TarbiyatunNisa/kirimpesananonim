@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+</head>
+<body>
+<header>
+  <h2>Panel Admin</h2>
+  <a href="index.html" onclick="logout()">Keluar</a>
+</header>
+
+<div class="container">
+  <h3>Daftar Pesan</h3>
+  <div id="daftarPesan"></div>
+  <button onclick="exportJSON()">Ekspor ke JSON</button>
+</div>
+
+<script src="firebase.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

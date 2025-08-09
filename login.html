@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>Login Admin</h2>
+</header>
+
+<div class="container">
+  <input type="password" id="password" placeholder="Masukkan password admin">
+  <button onclick="loginAdmin()">Login</button>
+</div>
+
+<script>
+function loginAdmin() {
+  const pass = document.getElementById('password').value;
+  if (pass === "admin123") {
+    localStorage.setItem("adminLogged", "true");
+    window.location.href = "admin.html";
+  } else {
+    alert("Password salah!");
+  }
+}
+</script>
+</body>
+</html>

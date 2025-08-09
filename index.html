@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pesan Anonim</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+</head>
+<body>
+<header>
+  <h2>Pesan Anonim</h2>
+  <a href="login.html">Masuk sebagai Admin</a>
+</header>
+
+<div class="container">
+  <h3>Kirim Pesan</h3>
+  <input type="text" id="nama" placeholder="Nama (opsional)">
+  <textarea id="pesan" placeholder="Tulis pesan..."></textarea>
+  <button onclick="kirimPesan()">Kirim</button>
+
+  <h3>Daftar Pesan</h3>
+  <div id="daftarPesan"></div>
+</div>
+
+<script src="firebase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
